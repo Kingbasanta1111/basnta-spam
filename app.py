@@ -17,7 +17,7 @@ app = Flask(__name__)
 # Function to load tokens from external API
 def load_tokens():
     try:
-        response = requests.get("https://raw.githubusercontent.com/ffwlxd/ffwlxd-spam/main/spam_bd.json")
+        response = requests.get("https://raw.githubusercontent.com/Kingbasanta1111/basnta-spam/main/spam_bd.json")
         if response.status_code == 200:
             tokens = [item["token"] for item in response.json()]
             return tokens
